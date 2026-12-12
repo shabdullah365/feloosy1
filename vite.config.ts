@@ -7,6 +7,7 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
+    base: '/feloosy1/',
     plugins: [
       react(),
       tailwindcss(),
@@ -14,7 +15,7 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         manifestFilename: 'manifest.json',
         manifest: {
-          id: '/',
+          id: '/feloosy1/',
           name: 'فلوسي — إدارة مصاريفك وحساباتك',
           short_name: 'فلوسي',
           description: 'تطبيق فلوسي لإدارة مصاريفك وحساباتك وميزانياتك وديونك وأهداف الادخار بالجنيه المصري ومن غير إنترنت.',
@@ -23,24 +24,24 @@ export default defineConfig(() => {
           display: 'standalone',
           dir: 'rtl',
           lang: 'ar',
-          start_url: '/',
-          scope: '/',
+          start_url: '/feloosy1/',
+          scope: '/feloosy1/',
           categories: ['finance', 'utilities'],
           icons: [
             {
-              src: '/pwa-192x192.png',
+              src: '/feloosy1/pwa-192x192.png',
               sizes: '192x192',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-512x512.png',
+              src: '/feloosy1/pwa-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-maskable-512x512.png',
+              src: '/feloosy1/pwa-maskable-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable',
